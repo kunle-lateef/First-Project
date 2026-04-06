@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Tasks</title>
+    <meta name="description" content="A beautiful and simple zen to-do list application.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-container">
+        <header>
+            <h1>Zen Tasks</h1>
+            <p>Your beautiful, persistent to-do list.</p>
+        </header>
+
+        <form id="task-form" class="input-group">
+            <input type="text" id="task-input" placeholder="What needs to be done?" required autocomplete="off">
+            <button type="submit" id="add-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="task-list">
+            <!-- Tasks will be injected here by JS -->
+        </ul>
+        
+        <div class="stats-row">
+            <span id="task-count">0 items left</span>
+            <button id="clear-completed" class="clear-btn">Clear completed</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
